@@ -1,0 +1,12 @@
+name: cems
+description: Course Enrollment Management System - A console application for managing students, courses, and enrollments.
+version: 1.0.0
+
+environment:
+  sdk: ^3.0.0
+
+dependencies:
+
+dev_dependencies:
+  lints: ^3.0.0
+
